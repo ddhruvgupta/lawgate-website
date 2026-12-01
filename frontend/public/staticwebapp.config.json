@@ -21,14 +21,18 @@
     },
     {
       "route": "/llms.txt"
+    },
+    {
+      "route": "/*",
+      "serve": "/index.html",
+      "statusCode": 200
     }
   ],
   "navigationFallback": {
     "rewrite": "/index.html",
     "exclude": [
       "/assets/*",
-      "/api/*",
-      "*.{css,js,svg,png,jpg,jpeg,webp,gif,ico,xml,txt,json,woff,woff2}"
+      "/api/*"
     ]
   },
   "globalHeaders": {
