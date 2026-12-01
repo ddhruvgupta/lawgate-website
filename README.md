@@ -39,7 +39,7 @@ lawgate-website/
 │   └── azure-static-web-apps-*.yml
 │
 ├── docker-compose.yml        # Local development setup
-├── staticwebapp.config.json  # Azure Static Web Apps config
+├── frontend/public/staticwebapp.config.json # Azure Static Web Apps config
 └── *.md                      # Documentation files
 ```
 
@@ -351,7 +351,7 @@ All UI components in: `frontend/src/components/ui/`
 ### Issue: Videos not playing in Azure
 
 **Solution**: Use `youtube-nocookie.com` embeds + CSP headers
-**Files**: `frontend/src/utils/youtube.ts`, `staticwebapp.config.json`
+**Files**: `frontend/src/utils/youtube.ts`, `frontend/public/staticwebapp.config.json`
 
 ### Issue: Contact form not sending emails
 
@@ -366,7 +366,7 @@ All UI components in: `frontend/src/components/ui/`
 ### Issue: CORS errors on API calls
 
 **Solution**: Azure Static Web Apps auto-proxies `/api/*` to backend
-**Config**: `staticwebapp.config.json`
+**Config**: `frontend/public/staticwebapp.config.json`
 
 ---
 
